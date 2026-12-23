@@ -1,0 +1,31 @@
+:root { font-family: Inter, system-ui, sans-serif; color: #e8efe8; background: #101612; line-height: 1.5; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+main { max-width: 1050px; margin: auto; padding: 32px 20px 64px; }
+header p, .muted, details p { color: #a4b3a5; }
+h1, h2, h3, p { margin: 0 0 12px; }
+h1 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.1; }
+.eyebrow { color: #b9ed73; letter-spacing: .13em; font-size: .75rem; font-weight: 700; margin-bottom: 10px; }
+nav { display: flex; gap: 8px; margin: 24px 0; flex-wrap: wrap; }
+button, input, select { font: inherit; }
+button { background: #253329; color: #e8efe8; border: 1px solid #3c5041; border-radius: 8px; padding: 9px 14px; cursor: pointer; }
+button.selected, button.primary { background: #b9ed73; color: #14200e; font-weight: 700; }
+button:disabled { opacity: .65; cursor: wait; }
+form, article { background: #18211a; border: 1px solid #304034; border-radius: 14px; padding: 22px; margin: 16px 0; }
+fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 15px; }
+label { display: grid; gap: 5px; font-size: .9rem; color: #bfcdbf; }
+input, select { width: 100%; min-width: 0; color: #e8efe8; background: #101612; border: 1px solid #405144; border-radius: 7px; padding: 9px; }
+button.primary { margin-top: 20px; }
+article h2 { color: #b9ed73; font-size: 2rem; }
+article section { margin: 20px 0; }
+summary { cursor: pointer; color: #b9ed73; }
+.track { position: relative; height: 12px; background: #334036; border-radius: 8px; margin: 20px 4px; }
+.track span { position: absolute; height: 100%; background: #91c953; border-radius: 8px; }
+.track i { position: absolute; height: 22px; width: 4px; background: white; top: -5px; transform: translateX(-50%); }
+.contribution { display: grid; grid-template-columns: 100px minmax(60px, 1fr) 130px; align-items: center; gap: 8px; padding: 5px 0; font-size: .85rem; }
+.bar-track { height: 18px; position: relative; background: linear-gradient(to right, transparent 49.5%, #829284 49.5%, #829284 50.5%, transparent 50.5%); }
+.bar-track i { position: absolute; top: 2px; height: 14px; border-radius: 3px; }
+.positive { left: 50%; background: #91c953; } .negative { right: 50%; background: #e6a36c; }
+.error { color: #ffae9b; } :focus-visible { outline: 2px solid #b9ed73; outline-offset: 3px; }
+@media (max-width: 520px) { .contribution { grid-template-columns: 70px minmax(40px, 1fr) 95px; font-size: .72rem; } form, article { padding: 14px; } }

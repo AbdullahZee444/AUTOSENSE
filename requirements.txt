@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn==1.10.0
+joblib
+fastapi
+uvicorn[standard]
+pydantic>=2
+shap==0.54.1
+httpx

@@ -109,11 +109,3 @@ def read_calibration(path, model_path):
     return data
 
 
-@lru_cache(maxsize=1)
-def read_segment_report(path, model_path):
-    import json
-    file = Path(path)
-    if not file.exists():
-        return None
-    report = json.loads(file.read_text(encoding="utf-8"))
-    return report if report.get("model_sha256") == file_digest(model_path) else None
